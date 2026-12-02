@@ -1,0 +1,869 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SPbSUT Schedule Parser//ru
+X-WR-CALNAME:Расписание ИТПИ-2514 (СПбГУТ)
+REFRESH-INTERVAL:PT1H
+X-PUBLISHED-TTL:1:00:00
+X-WR-TIMEZONE:Europe/Moscow
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Объектно-ориентированное прог
+ раммирование
+DTSTART;TZID=Europe/Moscow:20261123T090000
+DTEND;TZID=Europe/Moscow:20261123T103500
+DTSTAMP:20261202T162236Z
+UID:00aebeb3d0ccf2879bc68d1c2fb006eb4c19218a78c65e08153fc97489054d63@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 1\nП
+ реподаватель: Ермакова Татьяна Вячеслав
+ овна\nАудитория: 235\; Б22/2
+LOCATION:235\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Объектно-ориентированное п
+ рограммирование
+DTSTART;TZID=Europe/Moscow:20261123T104500
+DTEND;TZID=Europe/Moscow:20261123T122000
+DTSTAMP:20261202T162236Z
+UID:261ce20d64c2a3e0faba1718d54fdfbbe06dbe26b342262b340c10f2c0b83063@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 2\nПреподаватель:
+  Коробов Сергей Александрович\nАудитори
+ я: 705\; Б22/1
+LOCATION:705\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Дискретный анализ и основы 
+ математической статистики
+DTSTART;TZID=Europe/Moscow:20261123T130000
+DTEND;TZID=Europe/Moscow:20261123T143500
+DTSTAMP:20261202T162236Z
+UID:2e13cae795b9caafc077710002149814d4198ac1e4de33f724029ef0823329e0@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 3\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 116\; Б22/1
+LOCATION:116\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическая логика и тео
+ рия алгоритмов
+DTSTART;TZID=Europe/Moscow:20261123T144500
+DTEND;TZID=Europe/Moscow:20261123T162000
+DTSTAMP:20261202T162236Z
+UID:d0edcf594d6ce8117759eb210ee327aa614fe63bfe70c77adb613c841e628759@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 122\; Б22/1
+LOCATION:122\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математические модели в сетях 
+ связи
+DTSTART;TZID=Europe/Moscow:20261125T130000
+DTEND;TZID=Europe/Moscow:20261125T143500
+DTSTAMP:20261202T162236Z
+UID:0e7348e929c2e5bdb3e3d8c7d93c31cadf521c2eb9e63abe6951a121e2f5187a@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 3\nП
+ реподаватель: Дмитриева Виктория Виктор
+ овна\nАудитория: 425\; Б22/2
+LOCATION:425\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математическое и программное о
+ беспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261125T144500
+DTEND;TZID=Europe/Moscow:20261125T162000
+DTSTAMP:20261202T162236Z
+UID:3578e5b80aabb8cfbc76d51591d54411f4d46e519359029b7caa40904571a854@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 4\nП
+ реподаватель: Гребенщикова Александра А
+ ндреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическая логика и т
+ еория алгоритмов
+DTSTART;TZID=Europe/Moscow:20261125T163000
+DTEND;TZID=Europe/Moscow:20261125T180500
+DTSTAMP:20261202T162236Z
+UID:3cc2397281fd2c778c587edfe19612c33d5d6cda6dedb869ce49d44668cddb5b@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 129\; Б22/1
+LOCATION:129\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Основы деловых коммуника
+ ций
+DTSTART;TZID=Europe/Moscow:20261126T104500
+DTEND;TZID=Europe/Moscow:20261126T122000
+DTSTAMP:20261202T162236Z
+UID:bbe97d42aa67097fb869e6eab0641e3e7ff08ca2faace01a151abcb8ba549993@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 2\n
+ Преподаватель: Климентьев Егор Николаев
+ ич\nАудитория: 535\; Б22/2
+LOCATION:535\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Объектно-ориентированное
+  программирование
+DTSTART;TZID=Europe/Moscow:20261126T130000
+DTEND;TZID=Europe/Moscow:20261126T143500
+DTSTAMP:20261202T162236Z
+UID:2dd0e58da9d57b5b2af62221f44e5d31c636202d307a54cbbd1a1ba40ad50a7b@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 3\n
+ Преподаватель: Ермакова Татьяна Вячесла
+ вовна\nАудитория: 258\; Б22/2
+LOCATION:258\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическая логика и т
+ еория алгоритмов
+DTSTART;TZID=Europe/Moscow:20261126T144500
+DTEND;TZID=Europe/Moscow:20261126T162000
+DTSTAMP:20261202T162236Z
+UID:dfd4bf6136c6eb997b6ae482dd6b96ce8a6cc7a6f0296df4529c5afaa9b1adb2@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 301\; Б22/1
+LOCATION:301\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Дискретный анализ и основ
+ ы математической статистики
+DTSTART;TZID=Europe/Moscow:20261126T163000
+DTEND;TZID=Europe/Moscow:20261126T180500
+DTSTAMP:20261202T162236Z
+UID:262bbf8a480c09c8263b88c2758d4ecee4e0b0f6c6904e28244db1e8f308aac2@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 301\; Б22/1
+LOCATION:301\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261127T120000
+DTEND;TZID=Europe/Moscow:20261127T133000
+DTSTAMP:20261202T162236Z
+UID:15ffa43e95dc57d5f6cc5c42434c5f7f75b05566ff656cd3796f5708cf1d9ce4@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математические модели в сет
+ ях связи
+DTSTART;TZID=Europe/Moscow:20261127T144500
+DTEND;TZID=Europe/Moscow:20261127T162000
+DTSTAMP:20261202T162236Z
+UID:a088e59600c076f18c290ecd75833d49b79a073361a9a3e251698e95f0613042@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Парамонов Александр Иванович\nАудитори
+ я: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Объектно-ориентированное п
+ рограммирование
+DTSTART;TZID=Europe/Moscow:20261127T163000
+DTEND;TZID=Europe/Moscow:20261127T180500
+DTSTAMP:20261202T162236Z
+UID:79a394c7369d7fd8907f46d633f5668fc4596256d0d1d88be850f0c06b8c498d@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 5\nПреподаватель:
+  Коробов Сергей Александрович\nАудитори
+ я: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261130T120000
+DTEND;TZID=Europe/Moscow:20261130T133000
+DTSTAMP:20261202T162236Z
+UID:e58bdc6b83dd284e8ebed569decb5faab4eacdde1c0367cfa69f9714f49b3adf@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическая логика и тео
+ рия алгоритмов
+DTSTART;TZID=Europe/Moscow:20261130T144500
+DTEND;TZID=Europe/Moscow:20261130T162000
+DTSTAMP:20261202T162236Z
+UID:f2a0f0c387881ce932241c00456aa3d64e384de6adfb1449832fc330337cbd2f@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 122\; Б22/1
+LOCATION:122\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Основы деловых коммуникаци
+ й
+DTSTART;TZID=Europe/Moscow:20261130T163000
+DTEND;TZID=Europe/Moscow:20261130T180500
+DTSTAMP:20261202T162236Z
+UID:495a3f4e66390ffe0616673c7a317a1bd6e57a9b462cbd027274928f742a9537@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 5\nПреподаватель:
+  Несенчук Виктория Викторовна\nАудитори
+ я: 116\; Б22/1
+LOCATION:116\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математические модели в с
+ етях связи
+DTSTART;TZID=Europe/Moscow:20261202T130000
+DTEND;TZID=Europe/Moscow:20261202T143500
+DTSTAMP:20261202T162236Z
+UID:31595500c4dc9082aebc94e3e5ed231d0b04f19f26e3c28b330a07efcec5c10b@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 3\n
+ Преподаватель: Дмитриева Виктория Викто
+ ровна\nАудитория: 425\; Б22/2
+LOCATION:425\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическое и програм
+ мное обеспечение киберфизических систе
+ м
+DTSTART;TZID=Europe/Moscow:20261202T144500
+DTEND;TZID=Europe/Moscow:20261202T162000
+DTSTAMP:20261202T162236Z
+UID:13e12a49b01b821e7f3ca3806ed3c88b7b5906be9d2c2df6fd2d7e020eaec196@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Гребенщикова Александра 
+ Андреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математическое и программное о
+ беспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261202T163000
+DTEND;TZID=Europe/Moscow:20261202T180500
+DTSTAMP:20261202T162236Z
+UID:0870be645cfbd469144a43113675968146b484693628de580741d4c54f0a8618@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 5\nП
+ реподаватель: Гребенщикова Александра А
+ ндреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическая логика и т
+ еория алгоритмов
+DTSTART;TZID=Europe/Moscow:20261203T144500
+DTEND;TZID=Europe/Moscow:20261203T162000
+DTSTAMP:20261202T162236Z
+UID:6dc73aaa4b6def79e2086cca6954c66f0e3e555cb1d0dde17d9bffaca79e8abf@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 501\; Б22/2
+LOCATION:501\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Дискретный анализ и основ
+ ы математической статистики
+DTSTART;TZID=Europe/Moscow:20261203T163000
+DTEND;TZID=Europe/Moscow:20261203T180500
+DTSTAMP:20261202T162236Z
+UID:a55e36898c5211bd218b1623b8ae00be32e1e2bd81bbf166092dea3514670b5e@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 501\; Б22/2
+LOCATION:501\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261204T120000
+DTEND;TZID=Europe/Moscow:20261204T133000
+DTSTAMP:20261202T162236Z
+UID:2f4e28a6cc26513382fe41b321188f65a1d2345682eb3fa72a629f7ab45a20ff@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическое и программн
+ ое обеспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261204T144500
+DTEND;TZID=Europe/Moscow:20261204T162000
+DTSTAMP:20261202T162236Z
+UID:9ad503adfe96d467b05976b556f75fa45a3844babf95cb160e8312eb54f06254@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Гребенщикова Александра Андреевна\nАуд
+ итория: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математические модели в сет
+ ях связи
+DTSTART;TZID=Europe/Moscow:20261204T163000
+DTEND;TZID=Europe/Moscow:20261204T180500
+DTSTAMP:20261202T162236Z
+UID:3db27108749f4bd896129af7bc4793ddc2e30a7f41ff100a24d34cba5af03f48@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 5\nПреподаватель:
+  Парамонов Александр Иванович\nАудитори
+ я: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Машинно-зависимые языки програ
+ ммирования
+DTSTART;TZID=Europe/Moscow:20261205T130000
+DTEND;TZID=Europe/Moscow:20261205T143500
+DTSTAMP:20261202T162236Z
+UID:574ae511068f60e0db043ee76bbaa5364c3f772a6682d1592dea4a53940e2f8d@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 3\nП
+ реподаватель: Савельев Игорь Леонидович
+ \nАудитория: 237\; Б22/2\; ДОТ для ППС
+LOCATION:237\; Б22/2\; ДОТ для ППС
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Машинно-зависимые языки п
+ рограммирования
+DTSTART;TZID=Europe/Moscow:20261205T144500
+DTEND;TZID=Europe/Moscow:20261205T162000
+DTSTAMP:20261202T162236Z
+UID:6e3ee1608e9f9842c6d52f68463d0d587857be069d6ae3407d9f1cb62159f64c@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Савельев Игорь Леонидови
+ ч\nАудитория: 237\; Б22/2\; ДОТ для ППС
+LOCATION:237\; Б22/2\; ДОТ для ППС
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Объектно-ориентированное прог
+ раммирование
+DTSTART;TZID=Europe/Moscow:20261207T090000
+DTEND;TZID=Europe/Moscow:20261207T103500
+DTSTAMP:20261202T162236Z
+UID:ef8a0fa5c6eff8990f39d5a447743cb36616c85b366121937544a6f1d89615f1@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 1\nП
+ реподаватель: Ермакова Татьяна Вячеслав
+ овна\nАудитория: 235\; Б22/2
+LOCATION:235\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Объектно-ориентированное п
+ рограммирование
+DTSTART;TZID=Europe/Moscow:20261207T104500
+DTEND;TZID=Europe/Moscow:20261207T122000
+DTSTAMP:20261202T162236Z
+UID:8a4b43cecd32c632bd241f54136dfc40c5e98fa7f3648e5f65f0af50da4074cf@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 2\nПреподаватель:
+  Коробов Сергей Александрович\nАудитори
+ я: 705\; Б22/1
+LOCATION:705\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Дискретный анализ и основы 
+ математической статистики
+DTSTART;TZID=Europe/Moscow:20261207T130000
+DTEND;TZID=Europe/Moscow:20261207T143500
+DTSTAMP:20261202T162236Z
+UID:09c5909915b845cbd6e95c42ced46c48e52090fcf5f0dcebce7c0ee68a6d8b42@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 3\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 116\; Б22/1
+LOCATION:116\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическая логика и тео
+ рия алгоритмов
+DTSTART;TZID=Europe/Moscow:20261207T144500
+DTEND;TZID=Europe/Moscow:20261207T162000
+DTSTAMP:20261202T162236Z
+UID:ced2f08b5037a6c09b16c6fff5f19620e2a7ac40a6a07537a02911a4dbdd8782@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 122\; Б22/1
+LOCATION:122\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математические модели в сетях 
+ связи
+DTSTART;TZID=Europe/Moscow:20261209T130000
+DTEND;TZID=Europe/Moscow:20261209T143500
+DTSTAMP:20261202T162236Z
+UID:6d819c9eb1cd42befc1d58163bfdeda5183d686f97feda6f4b8101689dfca2bc@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 3\nП
+ реподаватель: Дмитриева Виктория Виктор
+ овна\nАудитория: 425\; Б22/2
+LOCATION:425\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математическое и программное о
+ беспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261209T144500
+DTEND;TZID=Europe/Moscow:20261209T162000
+DTSTAMP:20261202T162236Z
+UID:8d10bf19131674fc7c87027f93d1880a9129984fa123559892d2fba72d4feaa7@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 4\nП
+ реподаватель: Гребенщикова Александра А
+ ндреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Дискретный анализ и основ
+ ы математической статистики
+DTSTART;TZID=Europe/Moscow:20261209T163000
+DTEND;TZID=Europe/Moscow:20261209T180500
+DTSTAMP:20261202T162236Z
+UID:e18b29268d5bb7b1beb09ecfac12f94e26c53f7bdd942572dd0c84a0efd5a5fd@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 129\; Б22/1
+LOCATION:129\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Основы деловых коммуника
+ ций
+DTSTART;TZID=Europe/Moscow:20261210T104500
+DTEND;TZID=Europe/Moscow:20261210T122000
+DTSTAMP:20261202T162236Z
+UID:8b21f1d4b9d342e9cdd8046e1818e5f61064ebc7a21897d8338d433ea34eb6bc@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 2\n
+ Преподаватель: Климентьев Егор Николаев
+ ич\nАудитория: 535\; Б22/2
+LOCATION:535\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Объектно-ориентированное
+  программирование
+DTSTART;TZID=Europe/Moscow:20261210T130000
+DTEND;TZID=Europe/Moscow:20261210T143500
+DTSTAMP:20261202T162236Z
+UID:98712345cf03017d78eeb159373136db15b6a203fc48afafc890ab502b0bc9a2@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 3\n
+ Преподаватель: Ермакова Татьяна Вячесла
+ вовна\nАудитория: 258\; Б22/2
+LOCATION:258\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическая логика и т
+ еория алгоритмов
+DTSTART;TZID=Europe/Moscow:20261210T144500
+DTEND;TZID=Europe/Moscow:20261210T162000
+DTSTAMP:20261202T162236Z
+UID:ec84ddd0a6d9065255c1aa3f107dadd1ad2e78e862d3772a461deab493891320@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 301\; Б22/1
+LOCATION:301\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Дискретный анализ и основ
+ ы математической статистики
+DTSTART;TZID=Europe/Moscow:20261210T163000
+DTEND;TZID=Europe/Moscow:20261210T180500
+DTSTAMP:20261202T162236Z
+UID:02c359b9b7b16af0e4a613c28f93e895f6d4d0f6a98ed7c88822d3d4b917c285@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 301\; Б22/1
+LOCATION:301\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261211T120000
+DTEND;TZID=Europe/Moscow:20261211T133000
+DTSTAMP:20261202T162236Z
+UID:f303491cd26ab7ea7217c9902637635d715fa05c9eedb2ac6d9a3132b8a67b6d@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математические модели в сет
+ ях связи
+DTSTART;TZID=Europe/Moscow:20261211T144500
+DTEND;TZID=Europe/Moscow:20261211T162000
+DTSTAMP:20261202T162236Z
+UID:1b56c3cdf612aa0d932485f93189f2afcba082f33ca8bb9092cf9bcf10c441f2@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Парамонов Александр Иванович\nАудитори
+ я: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Машинно-зависимые языки п
+ рограммирования
+DTSTART;TZID=Europe/Moscow:20261212T144500
+DTEND;TZID=Europe/Moscow:20261212T162000
+DTSTAMP:20261202T162236Z
+UID:5f2d6fccfe910f7ac02a96120a06e1772741ebca9cce2fdd3587b09476345674@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Савельев Игорь Леонидови
+ ч\nАудитория: 260\; Б22/2
+LOCATION:260\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261214T120000
+DTEND;TZID=Europe/Moscow:20261214T133000
+DTSTAMP:20261202T162236Z
+UID:244c63e6aeedd914aa17e6720c6e24f74cd91bbba1588f056c3d63f1c7aaeca0@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математические модели в с
+ етях связи
+DTSTART;TZID=Europe/Moscow:20261216T130000
+DTEND;TZID=Europe/Moscow:20261216T143500
+DTSTAMP:20261202T162236Z
+UID:39dad3ddcac03b244250c073822cd8c6d8b39ac775d6ff0e43889644f0b8dc1d@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 3\n
+ Преподаватель: Дмитриева Виктория Викто
+ ровна\nАудитория: 425\; Б22/2
+LOCATION:425\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическое и програм
+ мное обеспечение киберфизических систе
+ м
+DTSTART;TZID=Europe/Moscow:20261216T144500
+DTEND;TZID=Europe/Moscow:20261216T162000
+DTSTAMP:20261202T162236Z
+UID:2b9cd1fdfb1b1cba0380b0d4ff7e1903301b11ff832e6614c18e4e5002a36ede@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Гребенщикова Александра 
+ Андреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Математическая логика и т
+ еория алгоритмов
+DTSTART;TZID=Europe/Moscow:20261217T144500
+DTEND;TZID=Europe/Moscow:20261217T162000
+DTSTAMP:20261202T162236Z
+UID:8cc32f19ea5cf0b4b7886597ac6162f635929ba4600858f11957fb2faaa318b7@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 501\; Б22/2
+LOCATION:501\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Дискретный анализ и основ
+ ы математической статистики
+DTSTART;TZID=Europe/Moscow:20261217T163000
+DTEND;TZID=Europe/Moscow:20261217T180500
+DTSTAMP:20261202T162236Z
+UID:9929e7ff8fc62d7f8d4e1c66c1f0fcf18b4a05ab34c828e3080a2b5e81e81b51@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 5\n
+ Преподаватель: Манилов Александр Никола
+ евич\nАудитория: 501\; Б22/2
+LOCATION:501\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Элективные дисциплины по 
+ физической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261218T120000
+DTEND;TZID=Europe/Moscow:20261218T133000
+DTSTAMP:20261202T162236Z
+UID:1a08f9d0f51ea96af54b2c20efd6d1afb0b0771b0f1ee06bf8c55c68327a24b3@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: Ф
+ З\nПреподаватель: Астафьев Василий Вячес
+ лавович\; Цирульников Николай Николаеви
+ ч\nАудитория: Динамит\; Ч13В
+LOCATION:Динамит\; Ч13В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическое и программн
+ ое обеспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261218T144500
+DTEND;TZID=Europe/Moscow:20261218T162000
+DTSTAMP:20261202T162236Z
+UID:114e9a561f52b5237723db0a831a74c3c26d49aee8799c8d42142d0d3a9ea172@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Гребенщикова Александра Андреевна\nАуд
+ итория: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математические модели в сет
+ ях связи
+DTSTART;TZID=Europe/Moscow:20261218T163000
+DTEND;TZID=Europe/Moscow:20261218T180500
+DTSTAMP:20261202T162236Z
+UID:632408203f7299c4237e2a4a056109757fa1f4b22434e1b19a4896508b1722dd@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 5\nПреподаватель:
+  Парамонов Александр Иванович\nАудитори
+ я: 704\; Б22/1
+LOCATION:704\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Машинно-зависимые языки програ
+ ммирования
+DTSTART;TZID=Europe/Moscow:20261219T130000
+DTEND;TZID=Europe/Moscow:20261219T143500
+DTSTAMP:20261202T162236Z
+UID:d1ce9c8eb0e3fcebf3d3dac6abe383c7265822913b29b800f8576d755ed8b285@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 3\nП
+ реподаватель: Савельев Игорь Леонидович
+ \nАудитория: 237\; Б22/2
+LOCATION:237\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ПРАКТИКА] Машинно-зависимые языки п
+ рограммирования
+DTSTART;TZID=Europe/Moscow:20261219T144500
+DTEND;TZID=Europe/Moscow:20261219T162000
+DTSTAMP:20261202T162236Z
+UID:928ec8e45cb12aed6f4b6ad28a76bc38571518300d69e0d201071bad920e86fb@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Практические занятия\nПара: 4\n
+ Преподаватель: Савельев Игорь Леонидови
+ ч\nАудитория: 237\; Б22/2
+LOCATION:237\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Объектно-ориентированное прог
+ раммирование
+DTSTART;TZID=Europe/Moscow:20261221T090000
+DTEND;TZID=Europe/Moscow:20261221T103500
+DTSTAMP:20261202T162236Z
+UID:5ccb550d78de8a1d5a90ff6a95bceb31094d97ae37a28d54e4c3b475cd7fd3be@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 1\nП
+ реподаватель: Ермакова Татьяна Вячеслав
+ овна\nАудитория: 235\; Б22/2
+LOCATION:235\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Объектно-ориентированное п
+ рограммирование
+DTSTART;TZID=Europe/Moscow:20261221T104500
+DTEND;TZID=Europe/Moscow:20261221T122000
+DTSTAMP:20261202T162236Z
+UID:0898f8a13f08032dd2224be2b9563bc6ffbf34df5b7fe20dece6b2a68712f14c@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 2\nПреподаватель:
+  Коробов Сергей Александрович\nАудитори
+ я: 705\; Б22/1
+LOCATION:705\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Дискретный анализ и основы 
+ математической статистики
+DTSTART;TZID=Europe/Moscow:20261221T130000
+DTEND;TZID=Europe/Moscow:20261221T143500
+DTSTAMP:20261202T162236Z
+UID:de0fbfb78c1fdc939086bcfdba3946b5d1057d81bfd2b8dabf3abafd24c5ed94@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 3\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 116\; Б22/1
+LOCATION:116\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛЕКЦИЯ] Математическая логика и тео
+ рия алгоритмов
+DTSTART;TZID=Europe/Moscow:20261221T144500
+DTEND;TZID=Europe/Moscow:20261221T162000
+DTSTAMP:20261202T162236Z
+UID:e667308a89b7226fd16e4b5ad435392b9f4490392759b858b43c978272216de5@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лекция\nПара: 4\nПреподаватель:
+  Плотников Павел Владимирович\nАудитори
+ я: 122\; Б22/1
+LOCATION:122\; Б22/1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математические модели в сетях 
+ связи
+DTSTART;TZID=Europe/Moscow:20261223T130000
+DTEND;TZID=Europe/Moscow:20261223T143500
+DTSTAMP:20261202T162236Z
+UID:22116e90366924d198c2b0a09a9aeb51d0db3d29a189767390dc4202f6927aa4@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 3\nП
+ реподаватель: Дмитриева Виктория Виктор
+ овна\nАудитория: 425\; Б22/2
+LOCATION:425\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЛАБ] Математическое и программное о
+ беспечение киберфизических систем
+DTSTART;TZID=Europe/Moscow:20261223T144500
+DTEND;TZID=Europe/Moscow:20261223T162000
+DTSTAMP:20261202T162236Z
+UID:740aa5fa938140947013cff46b536249645e078c86a38daeb663d3005483691a@sut-s
+ chedule
+CATEGORIES:Занятие
+DESCRIPTION:Тип: Лабораторная работа\nПара: 4\nП
+ реподаватель: Гребенщикова Александра А
+ ндреевна\nАудитория: 458\; Б22/2
+LOCATION:458\; Б22/2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЗАЧЁТ] Основы деловых коммуникаций
+DTSTART;TZID=Europe/Moscow:20261225T090000
+DTEND;TZID=Europe/Moscow:20261225T103500
+DTSTAMP:20261202T162236Z
+UID:3116482a5803fadfdd7cbafc1153e7606d09a6172149e85ef33cf107d302c91d@sut-s
+ chedule
+CATEGORIES:Зачёт
+DESCRIPTION:Тип: Зачет\nПара: 1\nПреподаватель: 
+ Несенчук В.В.\nАудитория: 500\; пр.Большевик
+ ов\,22\,к.2
+LOCATION:500\; пр.Большевиков\,22\,к.2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЗАЧЁТ] Машинно-зависимые языки прог
+ раммирования
+DTSTART;TZID=Europe/Moscow:20261226T144500
+DTEND;TZID=Europe/Moscow:20261226T162000
+DTSTAMP:20261202T162236Z
+UID:034360f4551245dbabc8d9393c6ccec7a50bb2852462a2e4fa880f45a88e1f0e@sut-s
+ chedule
+CATEGORIES:Зачёт
+DESCRIPTION:Тип: Зачет\nПара: 4\nПреподаватель: 
+ Савельев И.Л.\nАудитория: 258\; пр.Большевик
+ ов\,22\,к.2
+LOCATION:258\; пр.Большевиков\,22\,к.2
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЗАЧЁТ] Элективные дисциплины по физ
+ ической культуре и спорту
+DTSTART;TZID=Europe/Moscow:20261228T120000
+DTEND;TZID=Europe/Moscow:20261228T133000
+DTSTAMP:20261202T162236Z
+UID:65b0a89e6b6b1fbd85034d5e684939c6445363998cde0cb2d29e38bedac9e4d8@sut-s
+ chedule
+CATEGORIES:Зачёт
+DESCRIPTION:Тип: Зачет\nПара: 85\nПреподаватель: 
+ Астафьев В.В.\; Цирульников Н.Н.\nАудитори
+ я: Динамит\; пер. Челиева\, 13\, лит. В
+LOCATION:Динамит\; пер. Челиева\, 13\, лит. В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ЗАЧЁТ] Дискретный анализ и основы м
+ атематической статистики
+DTSTART;TZID=Europe/Moscow:20261230T130000
+DTEND;TZID=Europe/Moscow:20261230T143500
+DTSTAMP:20261202T162236Z
+UID:1229324115b03175a81c319611719a206cc388cf1c7947fcfbf884bd3a39430d@sut-s
+ chedule
+CATEGORIES:Зачёт
+DESCRIPTION:Тип: Зачет\nПара: 3\nПреподаватель: 
+ Манилов А.Н.\nАудитория: 540\; пр.Большевико
+ в\,22\,к.2
+LOCATION:540\; пр.Большевиков\,22\,к.2
+END:VEVENT
+END:VCALENDAR

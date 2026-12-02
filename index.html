@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расписание СПбГУТ (ИТПИ-2514) — Календарь</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📅</text></svg>">
+  <style>
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col justify-between antialiased">
+  <main class="max-w-2xl mx-auto px-4 py-10 sm:py-12 flex-grow w-full">
+    <div class="bg-white rounded-2xl shadow-xl p-6 sm:p-8 border border-slate-100">
+
+      <!-- Заголовок -->
+      <div class="flex items-center gap-3.5 mb-6">
+        <div class="w-12 h-12 bg-orange-600 text-white rounded-xl flex items-center justify-center text-2xl shadow-md shadow-orange-200 shrink-0" aria-hidden="true">
+          📅
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold text-slate-900">Расписание СПбГУТ — ИТПИ-2514</h1>
+          <p class="text-sm text-slate-600">Пары, зачёты и экзамены в формате iCalendar (.ics)</p>
+        </div>
+      </div>
+
+      <!-- Описание -->
+      <p class="text-slate-600 mb-6 leading-relaxed">
+        Подпишитесь на этот календарь в Google Календаре, Apple Calendar, Яндекс Календаре или Outlook, чтобы автоматически получать актуальное расписание занятий, зачётов и экзаменов с аудиториями и именами преподавателей.
+      </p>
+
+      <!-- Основные кнопки -->
+      <div class="flex flex-col sm:flex-row gap-3 mb-8">
+        <a id="webcal-btn" href="webcal://mickser03.github.io/SUT_ITPI-2514_schedule/schedule.ics" class="flex-1 text-center bg-orange-600 hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-600 text-white font-medium py-3 px-6 rounded-xl transition duration-150 shadow-md shadow-orange-200 flex items-center justify-center gap-2">
+          <span aria-hidden="true">📲</span>
+          <span>Добавить в Календарь (Apple / iOS)</span>
+        </a>
+        <a href="schedule.ics" download="schedule.ics" class="flex text-center bg-slate-100 hover:bg-slate-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-600 text-slate-800 font-medium py-3 px-5 rounded-xl transition duration-150 items-center justify-center gap-2">
+          <span aria-hidden="true">⬇️</span>
+          <span>Скачать .ics</span>
+        </a>
+      </div>
+
+      <!-- Ссылки для подписки -->
+      <div class="space-y-4 mb-8">
+        <div>
+          <label for="ics-url" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1">
+            Прямая ссылка для подписки (Google / Яндекс / Outlook):
+          </label>
+          <div class="flex gap-2">
+            <input id="ics-url" type="text" readonly value="https://mickser03.github.io/SUT_ITPI-2514_schedule/schedule.ics" class="w-full bg-slate-50 border border-slate-200 text-slate-800 text-sm rounded-lg px-3 py-2.5 font-mono focus:outline-none focus:ring-2 focus:ring-orange-500 select-all">
+            <button type="button" onclick="copyToClipboard('ics-url', this)" class="bg-slate-800 hover:bg-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-800 text-white text-sm px-4 py-2.5 rounded-lg font-medium transition duration-150 whitespace-nowrap">
+              Скопировать
+            </button>
+          </div>
+        </div>
+
+        <div>
+          <label for="raw-url" class="block text-xs font-semibold uppercase tracking-wider text-slate-600 mb-1">
+            Резервная ссылка (Raw GitHub):
+          </label>
+          <div class="flex gap-2">
+            <input id="raw-url" type="text" readonly value="https://raw.githubusercontent.com/MicksER03/SUT_ITPI-2514_schedule/main/schedule.ics" class="w-full bg-slate-50 border border-slate-200 text-slate-700 text-xs rounded-lg px-3 py-2 font-mono focus:outline-none focus:ring-2 focus:ring-orange-500 select-all">
+            <button type="button" onclick="copyToClipboard('raw-url', this)" class="bg-slate-200 hover:bg-slate-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-500 text-slate-800 text-xs px-3 py-2 rounded-lg font-medium transition duration-150 whitespace-nowrap">
+              Скопировать
+            </button>
+          </div>
+        </div>
+        <p id="copy-status" class="sr-only" aria-live="polite"></p>
+      </div>
+
+      <!-- Сводка из schedule.ics (подгружается на хостинге) -->
+      <section id="preview-section" class="hidden mb-8 border border-slate-200 rounded-xl p-4 bg-slate-50/70" aria-labelledby="preview-heading">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <h2 id="preview-heading" class="text-sm font-semibold text-slate-900">Ближайшие события в календаре</h2>
+          <div id="preview-counts" class="flex flex-wrap gap-1.5 text-xs"></div>
+        </div>
+        <ul id="preview-list" class="space-y-2 text-sm text-slate-700"></ul>
+      </section>
+
+      <!-- Инструкции -->
+      <section class="border-t border-slate-100 pt-6" aria-labelledby="instructions-heading">
+        <h2 id="instructions-heading" class="text-base font-semibold text-slate-900 mb-3">Как подписаться на расписание:</h2>
+        <ul class="space-y-3 text-sm text-slate-600">
+          <li class="flex items-start gap-2">
+            <span class="font-semibold text-orange-700 shrink-0">Google Calendar:</span>
+            <span>В веб-версии слева нажмите <strong>+</strong> рядом с <em>«Другие календари»</em> → <em>«Добавить по URL»</em> → вставьте скопированную ссылку.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="font-semibold text-orange-700 shrink-0">Apple Calendar:</span>
+            <span>Нажмите оранжевую кнопку выше или в приложении Календарь выберите <em>Файл → Новая подписка на календарь</em>.</span>
+          </li>
+          <li class="flex items-start gap-2">
+            <span class="font-semibold text-orange-700 shrink-0">Яндекс Календарь:</span>
+            <span>Нажмите на шестерёнку в левом меню → <em>«Добавить календарь по ссылке»</em> → укажите скопированный URL.</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Источники -->
+      <section class="mt-8 bg-orange-50 border border-orange-100 rounded-xl p-4 text-xs text-orange-950 space-y-2" aria-labelledby="sources-heading">
+        <div class="flex flex-wrap justify-between items-center gap-2">
+          <h2 id="sources-heading" class="font-semibold">🔄 Обновляется автоматически каждый час через GitHub Actions</h2>
+          <span class="text-orange-800 font-mono">group=56641</span>
+        </div>
+        <div class="flex flex-wrap gap-x-4 gap-y-1">
+          <a href="https://www.sut.ru/studentu/raspisanie/raspisanie-zanyatiy-studentov-ochnoy-i-vecherney-form-obucheniya?group=56641" target="_blank" rel="noopener noreferrer" class="font-medium underline hover:text-orange-700">Занятия (sut.ru)</a>
+          <a href="https://www.sut.ru/studentu/raspisanie/raspisanie-zachetov-studentov-ochnoy-i-vecherney-form-obucheniya?group=56641" target="_blank" rel="noopener noreferrer" class="font-medium underline hover:text-orange-700">Зачёты (sut.ru)</a>
+          <a href="https://www.sut.ru/studentu/raspisanie/raspisanie-ekzamenacionnoy-sessii?group=56641" target="_blank" rel="noopener noreferrer" class="font-medium underline hover:text-orange-700">Экзамены (sut.ru)</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="text-center py-4 text-xs text-slate-500">
+    <a id="repo-link" href="https://github.com/MicksER03/SUT_ITPI-2514_schedule" target="_blank" rel="noopener noreferrer" class="hover:underline">GitHub: MicksER03/SUT_ITPI-2514_schedule</a>
+  </footer>
+
+  <script>
+    function copyToClipboard(elementId, button) {
+      const input = document.getElementById(elementId);
+      const status = document.getElementById('copy-status');
+      input.select();
+      navigator.clipboard.writeText(input.value).then(() => {
+        const originalText = button.innerText;
+        button.innerText = 'Скопировано! ✓';
+        button.classList.add('bg-emerald-600', 'text-white');
+        status.textContent = 'Ссылка скопирована в буфер обмена.';
+        setTimeout(() => {
+          button.innerText = originalText;
+          button.classList.remove('bg-emerald-600', 'text-white');
+        }, 2000);
+      });
+    }
+
+    function setupDynamicUrls() {
+      if (!window.location.protocol.startsWith('http')) {
+        return;
+      }
+      const cleanPath = window.location.pathname
+        .replace(/\/index\.html$/, '')
+        .replace(/\/$/, '');
+      const hostUrl = window.location.origin + cleanPath + '/schedule.ics';
+      document.getElementById('ics-url').value = hostUrl;
+      document.getElementById('webcal-btn').href = hostUrl.replace(/^https?:/, 'webcal:');
+
+      if (window.location.hostname.endsWith('.github.io')) {
+        const user = window.location.hostname.split('.')[0];
+        const repo = cleanPath.replace(/^\//, '').split('/')[0];
+        if (user && repo) {
+          document.getElementById('raw-url').value =
+            `https://raw.githubusercontent.com/${user}/${repo}/main/schedule.ics`;
+          const repoLink = document.getElementById('repo-link');
+          repoLink.href = `https://github.com/${user}/${repo}`;
+          repoLink.textContent = `GitHub: ${user}/${repo}`;
+        }
+      }
+    }
+
+    function unescapeIcsText(val) {
+      return val.replace(/\\n/gi, ' ').replace(/\\([,;\\])/g, '$1');
+    }
+
+    function parseIcsDate(val) {
+      const m = val.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})/);
+      if (!m) return null;
+      return new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]), Number(m[4]), Number(m[5]), Number(m[6]));
+    }
+
+    function addBadge(parent, text, classes) {
+      const span = document.createElement('span');
+      span.className = `px-2 py-0.5 rounded-full font-medium ${classes}`;
+      span.textContent = text;
+      parent.appendChild(span);
+    }
+
+    async function loadSchedulePreview() {
+      if (!window.location.protocol.startsWith('http')) {
+        return;
+      }
+      try {
+        const resp = await fetch('schedule.ics', { cache: 'no-store' });
+        if (!resp.ok) return;
+        const raw = await resp.text();
+        const unfolded = raw.replace(/\r?\n[ \t]/g, '');
+        const lines = unfolded.split(/\r?\n/);
+
+        const events = [];
+        let current = null;
+        for (const line of lines) {
+          if (line === 'BEGIN:VEVENT') {
+            current = {};
+          } else if (line === 'END:VEVENT' && current) {
+            if (current.start && current.summary) {
+              events.push(current);
+            }
+            current = null;
+          } else if (current) {
+            const colon = line.indexOf(':');
+            if (colon === -1) continue;
+            const key = line.slice(0, colon).split(';')[0];
+            const val = line.slice(colon + 1);
+            if (key === 'DTSTART') current.start = parseIcsDate(val);
+            else if (key === 'SUMMARY') current.summary = unescapeIcsText(val);
+            else if (key === 'LOCATION') current.location = unescapeIcsText(val);
+            else if (key === 'CATEGORIES') current.category = unescapeIcsText(val);
+          }
+        }
+
+        if (events.length === 0) return;
+
+        let lessons = 0, zachets = 0, exams = 0;
+        for (const ev of events) {
+          if (ev.category === 'Зачёт' || ev.summary.includes('[ЗАЧЁТ]') || ev.summary.includes('[ДИФ. ЗАЧЁТ]')) {
+            zachets++;
+          } else if (ev.category === 'Экзамен' || ev.summary.includes('[ЭКЗАМЕН]')) {
+            exams++;
+          } else {
+            lessons++;
+          }
+        }
+
+        const countsEl = document.getElementById('preview-counts');
+        addBadge(countsEl, `Пары: ${lessons}`, 'bg-slate-200 text-slate-800');
+        addBadge(countsEl, `Зачёты: ${zachets}`, 'bg-amber-100 text-amber-900');
+        addBadge(countsEl, `Экзамены: ${exams}`, 'bg-rose-100 text-rose-900');
+
+        const now = new Date();
+        const upcoming = events
+          .filter(ev => ev.start >= now)
+          .sort((a, b) => a.start - b.start)
+          .slice(0, 5);
+
+        const listEl = document.getElementById('preview-list');
+        const fmt = new Intl.DateTimeFormat('ru-RU', {
+          day: '2-digit', month: '2-digit', weekday: 'short', hour: '2-digit', minute: '2-digit'
+        });
+
+        const toShow = upcoming.length > 0 ? upcoming : events.slice(-5);
+        for (const ev of toShow) {
+          const li = document.createElement('li');
+          li.className = 'flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1 bg-white rounded-lg px-3 py-2 border border-slate-200/80';
+
+          const titleSpan = document.createElement('span');
+          titleSpan.className = 'font-medium text-slate-900';
+          titleSpan.textContent = ev.summary;
+
+          const metaSpan = document.createElement('span');
+          metaSpan.className = 'text-xs text-slate-500 shrink-0';
+          const dateStr = fmt.format(ev.start);
+          metaSpan.textContent = ev.location ? `${dateStr} · ${ev.location}` : dateStr;
+
+          li.appendChild(titleSpan);
+          li.appendChild(metaSpan);
+          listEl.appendChild(li);
+        }
+
+        document.getElementById('preview-section').classList.remove('hidden');
+      } catch (_) {
+        // Не блокируем страницу, если предпросмотр недоступен
+      }
+    }
+
+    setupDynamicUrls();
+    loadSchedulePreview();
+  </script>
+</body>
+</html>
