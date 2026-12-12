@@ -21,10 +21,18 @@
 - **Apple Календарь (iOS / macOS)**: Открыть `webcal://...` (или кнопку на странице) / «Файл» → «Новая подписка на календарь».
 - **Яндекс Календарь**: Нажать на шестеренку в левой панели → «Добавить календарь по ссылке».
 
-## ⚙️ Настройка GitHub Pages и Actions
+## ⚙️ Автообновление через GitVerse (российские раннеры)
+
+Поскольку `sut.ru` блокирует зарубежные IP серверов GitHub Actions, автообновление вынесено в [`.gitverse/workflows/update-calendar.yaml`](.gitverse/workflows/update-calendar.yaml) (облачный раннер GitVerse в РФ, запуск каждый час):
+
+1. Импортируй этот репозиторий в [GitVerse](https://gitverse.ru) (кнопка **+** → *Импорт репозитория* по URL `https://github.com/MicksER03/SUT_ITPI-2514_schedule.git`).
+2. Создай на GitHub токен (Fine-grained PAT: **Settings → Developer settings → Personal access tokens → Fine-grained tokens** → выбери репозиторий `SUT_ITPI-2514_schedule` → право `Contents: Read and write`).
+3. В репозитории на **GitVerse** открой **Настройки → Секреты (CI/CD)** и добавь секрет `GH_TOKEN` с этим токеном.
+4. Запусти workflow вручную во вкладке **CI/CD** (далее он будет работать по `cron` каждый час и пушить свежий `schedule.ics` на GitHub).
+
+## ⚙️ Настройка GitHub Pages
 
 1. Откройте **Settings** → **Pages** и выберите **Source**: `Deploy from a branch`, **Branch**: `main`, `/ (root)` → **Save**.
-2. Вкладка **Actions** → **Update calendar** запускается каждый час автоматически (также можно нажать **Run workflow** вручную).
 
 ## 🛠 Локальный запуск
 
