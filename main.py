@@ -148,7 +148,24 @@ def clean_text(text: str) -> str:
 
 def clean_location(raw: str) -> str:
     text = clean_text(raw)
-    return re.sub(r"^ауд\.?\s*:?\s*", "", text, flags=re.IGNORECASE).strip()
+    text = re.sub(r"^ауд\.?\s*:?\s*", "", text, flags=re.IGNORECASE).strip()
+    if not text:
+        return ""
+
+    parts = [p.strip() for p in text.split(";") if p.strip()]
+    room = parts[0]
+    if len(parts) >= 2:
+        building = parts[1]
+        corpus_match = re.search(
+            r"(?:Б\s*22\s*/\s*(\d+)|к\.?\s*(\d+))",
+            building,
+            flags=re.IGNORECASE,
+        )
+        if corpus_match:
+            corpus = corpus_match.group(1) or corpus_match.group(2)
+            if not room.endswith(f"/{corpus}"):
+                return f"{room}/{corpus}"
+    return room
 
 
 def clean_teacher_full(raw: str) -> str:
