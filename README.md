@@ -30,6 +30,14 @@
 3. В репозитории на **GitVerse** открой **Настройки → Секреты (CI/CD)** и добавь секрет `GH_TOKEN` с этим токеном.
 4. Запусти workflow вручную во вкладке **CI/CD** (далее он будет работать по `cron` каждый час и пушить свежий `schedule.ics` на GitHub).
 
+## 🔔 Уведомления в Telegram
+
+При каждом изменении `schedule.ics` GitHub Actions запускает [`.github/workflows/notify-telegram.yml`](.github/workflows/notify-telegram.yml) и присылает список изменений (добавленные, изменённые и отменённые события для текущих и будущих дат).
+
+Чтобы включить уведомления, добавь в **Settings → Secrets and variables → Actions** на GitHub два секрета:
+- `TG_BOT_TOKEN` — токен бота от `@BotFather`
+- `TG_CHAT_ID` — твой Telegram ID (или ID группы; можно указать несколько через запятую)
+
 ## ⚙️ Настройка GitHub Pages
 
 1. Откройте **Settings** → **Pages** и выберите **Source**: `Deploy from a branch`, **Branch**: `main`, `/ (root)` → **Save**.
